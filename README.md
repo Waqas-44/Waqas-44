@@ -34,5 +34,5 @@ An open agentic web platform designed to streamline **electrical protection sizi
 ---
 
 ###  Connect
-- **GitHub:** `https://github.com/<your-username>`
-- **LinkedIn:** `https://linkedin.com/in/<your-linkedin>`
+- **GitHub:** `https://github.com/<Waqas-44>`
+
